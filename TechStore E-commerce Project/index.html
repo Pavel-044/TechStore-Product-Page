@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore Kenya</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="#">TechStore KE</a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="header-actions">
+                <a href="#" class="account"><i class="far fa-user"></i> Account</a>
+                <a href="#" class="wishlist"><i class="far fa-heart"></i> Wishlist</a>
+                <div class="cart">
+                    <a href="#"><i class="fas fa-shopping-cart"></i> Cart</a>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="breadcrumb">
+        <div class="container">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Electronics</a></li>
+                <li><a href="#">Smartphones</a></li>
+                <li>Premium Smartphone X</li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="product-page">
+        <div class="container">
+            <div class="product-container">
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img id="main-image" src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&h=500&q=80" alt="Premium Smartphone X">
+                        <button class="zoom-btn"><i class="fas fa-search-plus"></i></button>
+                    </div>
+                    <div class="thumbnail-container">
+                        <div class="thumbnail active" data-image="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&h=500&q=80">
+                            <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&h=100&q=80" alt="Front View">
+                        </div>
+                        <div class="thumbnail" data-image="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&h=500&q=80">
+                            <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&h=100&q=80" alt="Side View">
+                        </div>
+                        <div class="thumbnail" data-image="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&h=500&q=80">
+                            <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&h=100&q=80" alt="Back View">
+                        </div>
+                        <div class="thumbnail" data-image="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&h=500&q=80">
+                            <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&h=100&q=80" alt="Accessories">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-details">
+                    <div class="product-badge">BESTSELLER</div>
+                    <h1>Premium Smartphone X - 128GB, 6GB RAM, Dual SIM</h1>
+                    <div class="rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="review-count">142 Reviews</span>
+                        <span class="verified"><i class="fas fa-check-circle"></i> Verified Purchase</span>
+                        <a href="#reviews" class="view-all-reviews">View all reviews</a>
+                    </div>
+
+                    <div class="price-container">
+                        <span class="current-price">KSh 89,999</span>
+                        <span class="original-price">KSh 109,999</span>
+                        <span class="discount">-18%</span>
+                    </div>
+
+                    <div class="availability">
+                        <i class="fas fa-check-circle in-stock"></i> In Stock (25 units)
+                    </div>
+
+                    <div class="delivery-info">
+                        <div class="delivery-option">
+                            <i class="fas fa-truck"></i>
+                            <span>Delivery: <strong>KSh 500</strong> - <strong>Tomorrow</strong></span>
+                        </div>
+                        <div class="delivery-option">
+                            <i class="fas fa-store"></i>
+                            <span>Pickup: <strong>Available at 5 stores</strong> near you</span>
+                        </div>
+                    </div>
+
+                    <div class="color-options">
+                        <h3>Color:</h3>
+                        <div class="color-selector">
+                            <div class="color-option active" data-color="Midnight Black">
+                                <span style="background-color: #000;"></span>
+                                <p>Midnight Black</p>
+                            </div>
+                            <div class="color-option" data-color="Ocean Blue">
+                                <span style="background-color: #1976D2;"></span>
+                                <p>Ocean Blue</p>
+                            </div>
+                            <div class="color-option" data-color="Pearl White">
+                                <span style="background-color: #f5f5f5;"></span>
+                                <p>Pearl White</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quantity-selector">
+                        <h3>Quantity:</h3>
+                        <div class="quantity-control">
+                            <button class="decrement">-</button>
+                            <input type="number" value="1" min="1" max="10">
+                            <button class="increment">+</button>
+                        </div>
+                        <span class="max-quantity">Max: 10 units per customer</span>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> ADD TO CART
+                        </button>
+                        <button class="buy-now">
+                            <i class="fas fa-bolt"></i> BUY NOW
+                        </button>
+                        <button class="wishlist">
+                            <i class="far fa-heart"></i> SAVE FOR LATER
+                        </button>
+                    </div>
+
+                    <div class="product-highlights">
+                        <h3>Highlights:</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> 6.5" AMOLED Display (120Hz)</li>
+                            <li><i class="fas fa-check"></i> 108MP Triple Camera System</li>
+                            <li><i class="fas fa-check"></i> Snapdragon 888 Processor</li>
+                            <li><i class="fas fa-check"></i> 5000mAh Battery with 65W Fast Charging</li>
+                            <li><i class="fas fa-check"></i> 2 Years Warranty</li>
+                        </ul>
+                    </div>
+
+                    <div class="product-meta">
+                        <div class="meta-item">
+                            <span>Brand:</span> <strong>Premium</strong>
+                        </div>
+                        <div class="meta-item">
+                            <span>Model:</span> <strong>Smartphone X</strong>
+                        </div>
+                        <div class="meta-item">
+                            <span>SKU:</span> <strong>PSX-128-BLK</strong>
+                        </div>
+                        <div class="meta-item">
+                            <span>Category:</span> <strong>Smartphones</strong>
+                        </div>
+                    </div>
+
+                    <div class="share-buttons">
+                        <span>Share:</span>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-tabs">
+                <ul class="tab-nav">
+                    <li class="active" data-tab="description">Description</li>
+                    <li data-tab="specifications">Specifications</li>
+                    <li data-tab="reviews">Reviews (142)</li>
+                    <li data-tab="questions">Questions (23)</li>
+                </ul>
+
+                <div class="tab-content active" id="description">
+                    <h2>Product Description</h2>
+                    <p>The Premium Smartphone X is the latest flagship device with cutting-edge technology and premium design. Featuring a 6.5-inch AMOLED display with 120Hz refresh rate, triple camera system with 108MP main sensor, and powerful Snapdragon 888 processor.</p>
+                    
+                    <h3>Key Features:</h3>
+                    <ul>
+                        <li>6.5-inch AMOLED Display (2400 × 1080, 120Hz)</li>
+                        <li>Triple Camera System: 108MP main + 12MP ultra-wide + 8MP telephoto</li>
+                        <li>Snapdragon 888 Processor with 6GB RAM</li>
+                        <li>128GB Internal Storage (non-expandable)</li>
+                        <li>5000mAh Battery with 65W Fast Charging</li>
+                        <li>5G Connectivity, Dual SIM</li>
+                        <li>Android 13 with Premium UI</li>
+                        <li>In-display Fingerprint Sensor, Face Unlock</li>
+                        <li>IP68 Water and Dust Resistance</li>
+                    </ul>
+                    
+                    <div class="video-review">
+                        <h3>Video Review</h3>
+                        <div class="video-container">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="specifications">
+                    <h2>Technical Specifications</h2>
+                    <table>
+                        <tr>
+                            <th>Brand</th>
+                            <td>Premium</td>
+                        </tr>
+                        <tr>
+                            <th>Model</th>
+                            <td>Smartphone X</td>
+                        </tr>
+                        <tr>
+                            <th>Display</th>
+                            <td>6.5-inch AMOLED, 120Hz, HDR10+</td>
+                        </tr>
+                        <tr>
+                            <th>Processor</th>
+                            <td>Qualcomm Snapdragon 888</td>
+                        </tr>
+                        <tr>
+                            <th>RAM</th>
+                            <td>6GB LPDDR5</td>
+                        </tr>
+                        <tr>
+                            <th>Storage</th>
+                            <td>128GB UFS 3.1</td>
+                        </tr>
+                        <tr>
+                            <th>Rear Camera</th>
+                            <td>108MP (main) + 12MP (ultrawide) + 8MP (telephoto)</td>
+                        </tr>
+                        <tr>
+                            <th>Front Camera</th>
+                            <td>32MP</td>
+                        </tr>
+                        <tr>
+                            <th>Battery</th>
+                            <td>5000mAh, 65W fast charging</td>
+                        </tr>
+                        <tr>
+                            <th>OS</th>
+                            <td>Android 13 with Premium UI</td>
+                        </tr>
+                        <tr>
+                            <th>Connectivity</th>
+                            <td>5G, Wi-Fi 6, Bluetooth 5.2, NFC</td>
+                        </tr>
+                        <tr>
+                            <th>Dimensions</th>
+                            <td>160.2 x 73.5 x 8.1 mm</td>
+                        </tr>
+                        <tr>
+                            <th>Weight</th>
+                            <td>196g</td>
+                        </tr>
+                        <tr>
+                            <th>Colors</th>
+                            <td>Midnight Black, Ocean Blue, Pearl White</td>
+                        </tr>
+                        <tr>
+                            <th>Warranty</th>
+                            <td>2 Years Manufacturer Warranty</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="tab-content" id="reviews">
+                    <div class="reviews-header">
+                        <h2>Customer Reviews</h2>
+                        <button class="write-review-btn"><i class="fas fa-pen"></i> Write a Review</button>
+                    </div>
+                    
+                    <div class="review-summary">
+                        <div class="overall-rating">
+                            <div class="average">4.6</div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="total">142 reviews</div>
+                        </div>
+                        <div class="rating-bars">
+                            <div class="bar">
+                                <span>5 star</span>
+                                <div class="progress">
+                                    <div class="progress-fill" style="width: 72%;"></div>
+                                </div>
+                                <span>72%</span>
+                            </div>
+                            <div class="bar">
+                                <span>4 star</span>
+                                <div class="progress">
+                                    <div class="progress-fill" style="width: 18%;"></div>
+                                </div>
+                                <span>18%</span>
+                            </div>
+                            <div class="bar">
+                                <span>3 star</span>
+                                <div class="progress">
+                                    <div class="progress-fill" style="width: 6%;"></div>
+                                </div>
+                                <span>6%</span>
+                            </div>
+                            <div class="bar">
+                                <span>2 star</span>
+                                <div class="progress">
+                                    <div class="progress-fill" style="width: 2%;"></div>
+                                </div>
+                                <span>2%</span>
+                            </div>
+                            <div class="bar">
+                                <span>1 star</span>
+                                <div class="progress">
+                                    <div class="progress-fill" style="width: 2%;"></div>
+                                </div>
+                                <span>2%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-filters">
+                        <button class="active">All Reviews</button>
+                        <button>Verified Purchase</button>
+                        <button>With Images</button>
+                        <button>5 Star</button>
+                        <button>4 Star</button>
+                        <button>3 Star</button>
+                        <button>2 Star</button>
+                        <button>1 Star</button>
+                    </div>
+
+                    <div class="review-list">
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer">
+                                    <div class="avatar">JD</div>
+                                    <div class="name">John D.</div>
+                                </div>
+                                <div class="review-meta">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <div class="date">2 days ago</div>
+                                    <div class="verified"><i class="fas fa-check-circle"></i> Verified Purchase</div>
+                                </div>
+                            </div>
+                            <div class="review-title">Excellent phone with amazing camera!</div>
+                            <div class="review-content">
+                                <p>I've been using this phone for a week now and I'm extremely impressed. The camera quality is outstanding, especially in low light. The 120Hz display is buttery smooth and the battery lasts all day with heavy use.</p>
+                                <div class="review-images">
+                                    <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&h=150&q=80" alt="Review Image">
+                                    <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&h=150&q=80" alt="Review Image">
+                                </div>
+                            </div>
+                            <div class="review-helpful">
+                                <span>Was this review helpful?</span>
+                                <button>Yes (12)</button>
+                                <button>No (1)</button>
+                                <button class="report">Report</button>
+                            </div>
+                        </div>
+
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer">
+                                    <div class="avatar">SA</div>
+                                    <div class="name">Sarah A.</div>
+                                </div>
+                                <div class="review-meta">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <div class="date">1 week ago</div>
+                                    <div class="verified"><i class="fas fa-check-circle"></i> Verified Purchase</div>
+                                </div>
+                            </div>
+                            <div class="review-title">Great phone but gets warm</div>
+                            <div class="review-content">
+                                <p>Overall a great device with premium build quality. The only issue I've noticed is that it gets quite warm during gaming or when using the camera for extended periods. Performance is excellent though.</p>
+                            </div>
+                            <div class="review-helpful">
+                                <span>Was this review helpful?</span>
+                                <button>Yes (8)</button>
+                                <button>No (3)</button>
+                                <button class="report">Report</button>
+                            </div>
+                        </div>
+
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer">
+                                    <div class="avatar">MT</div>
+                                    <div class="name">Michael T.</div>
+                                </div>
+                                <div class="review-meta">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <div class="date">2 weeks ago</div>
+                                </div>
+                            </div>
+                            <div class="review-title">Good value for money</div>
+                            <div class="review-content">
+                                <p>Compared to other flagships, this phone offers great value. The camera is almost as good as more expensive models, and the battery life is impressive. The UI could be smoother though.</p>
+                            </div>
+                            <div class="review-helpful">
+                                <span>Was this review helpful?</span>
+                                <button>Yes (5)</button>
+                                <button>No (0)</button>
+                                <button class="report">Report</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="load-more">Load More Reviews</button>
+
+                    <div class="write-review" id="write-review">
+                        <h3>Write a Review</h3>
+                        <form id="review-form">
+                            <div class="form-group">
+                                <label>Rating *</label>
+                                <div class="rating-input">
+                                    <i class="far fa-star" data-rating="1"></i>
+                                    <i class="far fa-star" data-rating="2"></i>
+                                    <i class="far fa-star" data-rating="3"></i>
+                                    <i class="far fa-star" data-rating="4"></i>
+                                    <i class="far fa-star" data-rating="5"></i>
+                                    <input type="hidden" name="rating" id="rating-value" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="review-title">Review Title *</label>
+                                <input type="text" id="review-title" placeholder="Summarize your experience" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="review-text">Your Review *</label>
+                                <textarea id="review-text" placeholder="Tell us about your experience with this product" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="reviewer-name">Your Name *</label>
+                                <input type="text" id="reviewer-name" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Add Photos (Optional)</label>
+                                <div class="image-upload">
+                                    <div class="upload-preview"></div>
+                                    <label for="review-images" class="upload-btn">
+                                        <i class="fas fa-camera"></i> Add Photos
+                                    </label>
+                                    <input type="file" id="review-images" multiple accept="image/*">
+                                </div>
+                            </div>
+                            <button type="submit" class="submit-review">Submit Review</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="questions">
+                    <div class="questions-header">
+                        <h2>Customer Questions</h2>
+                        <button class="ask-question-btn"><i class="fas fa-question-circle"></i> Ask a Question</button>
+                    </div>
+
+                    <div class="question-list">
+                        <div class="question">
+                            <div class="question-text">Does this phone support wireless charging?</div>
+                            <div class="question-meta">
+                                <span class="answer-count">2 answers</span>
+                                <span class="date">Last answered 5 days ago</span>
+                            </div>
+                            <div class="question-answers">
+                                <div class="answer">
+                                    <div class="answer-meta">
+                                        <span class="answer-author">TechStore Support</span>
+                                        <span class="answer-date">5 days ago</span>
+                                    </div>
+                                    <div class="answer-text">
+                                        Yes, the Premium Smartphone X supports 15W wireless charging with compatible Qi chargers.
+                                    </div>
+                                </div>
+                                <div class="answer">
+                                    <div class="answer-meta">
+                                        <span class="answer-author">James K.</span>
+                                        <span class="answer-date">3 days ago</span>
+                                        <span class="verified"><i class="fas fa-check-circle"></i> Verified Owner</span>
+                                    </div>
+                                    <div class="answer-text">
+                                        I can confirm it works well with my wireless charger. Charges a bit slower than wired but very convenient.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="question">
+                            <div class="question-text">Is there a screen protector included in the box?</div>
+                            <div class="question-meta">
+                                <span class="answer-count">1 answer</span>
+                                <span class="date">Last answered 1 week ago</span>
+                            </div>
+                            <div class="question-answers">
+                                <div class="answer">
+                                    <div class="answer-meta">
+                                        <span class="answer-author">TechStore Support</span>
+                                        <span class="answer-date">1 week ago</span>
+                                    </div>
+                                    <div class="answer-text">
+                                        Yes, the phone comes with a pre-installed screen protector and an additional one in the box.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="load-more">Load More Questions</button>
+
+                    <div class="ask-question" id="ask-question">
+                        <h3>Ask a Question</h3>
+                        <form id="question-form">
+                            <div class="form-group">
+                                <label for="question-text">Your Question *</label>
+                                <textarea id="question-text" placeholder="What would you like to know about this product?" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="questioner-name">Your Name *</label>
+                                <input type="text" id="questioner-name" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="questioner-email">Your Email *</label>
+                                <input type="email" id="questioner-email" placeholder="Enter your email" required>
+                            </div>
+                            <button type="submit" class="submit-question">Submit Question</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="related-products">
+        <div class="container">
+            <h2>Frequently Bought Together</h2>
+            <div class="frequently-bought">
+                <div class="bundle-items">
+                    <div class="bundle-item">
+                        <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&h=100&q=80" alt="Smartphone X">
+                        <div class="bundle-item-info">
+                            <h4>Premium Smartphone X</h4>
+                            <div class="price">KSh 89,999</div>
+                        </div>
+                    </div>
+                    <div class="bundle-plus">+</div>
+                    <div class="bundle-item">
+                        <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&h=100&q=80" alt="Wireless Earbuds">
+                        <div class="bundle-item-info">
+                            <h4>Wireless Earbuds Pro</h4>
+                            <div class="price">KSh 12,999</div>
+                        </div>
+                    </div>
+                    <div class="bundle-plus">+</div>
+                    <div class="bundle-item">
+                        <img src="https://m.media-amazon.com/images/I/61iN5byJrXL.jpg" alt="Fast Charger">
+                        <div class="bundle-item-info">
+                            <h4>65W Fast Charger</h4>
+                            <div class="price">KSh 4,999</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bundle-total">
+                    <div class="total-price">Total: KSh 107,997</div>
+                    <div class="bundle-savings">You save: KSh 5,000</div>
+                    <button class="add-bundle-to-cart">Add All to Cart</button>
+                </div>
+            </div>
+
+            <h2>You May Also Like</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1611791484670-ce19b801d192?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80" alt="Smartphone Y">
+                        <div class="discount-badge">-15%</div>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Smartphone Y - 256GB, 8GB RAM</h3>
+                        <div class="price">
+                            <span class="current">KSh 99,999</span>
+                            <span class="original">KSh 119,999</span>
+                        </div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="count">(87)</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80" alt="Smartphone Z">
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Smartphone Z - 128GB, 6GB RAM</h3>
+                        <div class="price">
+                            <span class="current">KSh 69,999</span>
+                        </div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="count">(42)</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80" alt="Smartphone A">
+                        <div class="discount-badge">-25%</div>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Smartphone A - 256GB, 12GB RAM</h3>
+                        <div class="price">
+                            <span class="current">KSh 129,999</span>
+                            <span class="original">KSh 169,999</span>
+                        </div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="count">(156)</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1595941069915-4ebc5197c14a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80" alt="Smartphone B">
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Smartphone B - 64GB, 4GB RAM</h3>
+                        <div class="price">
+                            <span class="current">KSh 49,999</span>
+                        </div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="count">(64)</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="recently-viewed">
+        <div class="container">
+            <h2>Recently Viewed</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80" alt="Smartwatch">
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Smartwatch Pro</h3>
+                        <div class="price">
+                            <span class="current">KSh 24,999</span>
+                        </div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="count">(38)</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQcbCgkFLv9AE2iIG06Q4ijCX2-haviLWd5sjO0a_2xZvz9F6AitC-GrkjmCOp2VITf3hVR0Ubx7I5eHO2ap1eVXnW7ZM_KoGCJJL8VAzIaan0Oc5BVeEiYfUX9lx1KHeiis9hF9vLjuw&usqp=CAc" alt="Power Bank">
+                        <div class="discount-badge">-10%</div>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">20,000mAh Power Bank</h3>
+                        <div class="price">
+                            <span class="current">KSh 5,999</span>
+                            <span class="original">KSh 6,599</span>
+                        </div>
+                        <div class="rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="count">(27)</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Returns & Refunds</a></li>
+                        <li><a href="#">Shipping Information</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>About TechStore</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Payment Methods</h3>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fas fa-money-bill-wave"></i>
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Follow Us</h3>
+                    <div class="social-media">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column newsletter">
+                    <h3>Subscribe to Newsletter</h3>
+                    <p>Get the latest updates on new products and upcoming sales</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 TechStore Kenya. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Sitemap</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="mini-cart">
+        <div class="mini-cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="mini-cart-items">
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Your cart is empty</p>
+                <button class="continue-shopping">Continue Shopping</button>
+            </div>
+        </div>
+        <div class="mini-cart-footer">
+            <div class="cart-total">
+                <span>Subtotal:</span>
+                <span class="total-amount">KSh 0</span>
+            </div>
+            <button class="checkout-btn">PROCEED TO CHECKOUT</button>
+            <button class="view-cart">VIEW CART</button>
+        </div>
+    </div>
+
+    <div class="overlay"></div>
+
+    <div class="notification-center"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
